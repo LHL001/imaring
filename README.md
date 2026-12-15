@@ -426,3 +426,10 @@
 [Debian 全球镜像站](https://www.debian.org/mirror/list.zh-cn.html?source=imaring.com)
 
 > Debian 正通过数百个服务器（镜像）在网络上散布。使用离您较近的服务器将可能提高下载速度，并且也减轻中央服务器与全球网络的负担。
+
+
+
+
+## 🚩实用工具
+
+- [RDVCC 融达虚拟信用卡](https://rdvcc.com/) - 全球 Visa / Mastercard 及美国 BIN 虚拟信用卡平台，支持 USDT 充值，适用于海外 AI 工具、云服务与跨境支付
